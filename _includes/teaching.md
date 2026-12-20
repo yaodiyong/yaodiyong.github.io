@@ -4,7 +4,7 @@
 
 <li><strong>Nankai University</strong>
 <br>Life Insurance (Spring 2026)
-<br>Advanced Econometrics (2) (Spring 2026)
+<br>Advanced Econometrics II (Spring 2026)
 </li>
 
 <li><strong>Southern University of Science and Technology</strong>, Grader
