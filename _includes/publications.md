@@ -4,6 +4,8 @@ Note: * denotes the corresponding author, and # means that authors are alphabeti
 
 <ol>
 
+<li><strong>Yong, Y.</strong>, Boonen, T.J., Jiang, W., and Zhang, Y.* (2026). Optimal relief in catastrophe insurance with premium subsidies: A welfare-based analysis. <i><b>Annals of Actuarial Science</b></i>. Forthcoming. </li>
+
 <li>Xie, J., <strong>Yong, Y.</strong> and Zhang, Z. (2026). Valuation of guaranteed minimum accumulation benefits with surrender risk in exponential Levy models. <i><b>Bulletin of the Malaysian Mathematical Sciences Society</b></i>. Forthcoming. </li>
 
 <li>Pu, T., <strong>Yong, Y.</strong>, Zhang, J. and Zhang, Y. (2026). Stochastic dominance for claim spacings from heterogeneous insurance portfolios. <i><b> Statistical Theory and Related Fields</b></i>. Forthcoming. (<a href="https://www.tandfonline.com/doi/full/10.1080/24754269.2026.2733597">Link</a>) </li>
@@ -38,8 +40,6 @@ Note: * denotes the corresponding author, and # means that authors are alphabeti
 
 ## Working papers
 <ol>
-
-<li><strong>Yong, Y.</strong>, Boonen, T.J., Jiang, W., and Zhang, Y.* (2026). Optimal relief in catastrophe insurance with premium subsidies: A welfare-based analysis. Under Revision. </li>
 
 <li><strong>Yong, Y.</strong>, Zhang, Y.*, and Zhu, X. (2026). Risk sharing with government protection under distorted probabilities. Under Review.</li>
 
